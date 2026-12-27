@@ -192,11 +192,21 @@
                 <a href="#services" class="text-gray-700 hover:accent-gold transition">Services</a>
                 <a href="#contact" class="text-gray-700 hover:accent-gold transition">Contact</a>
             </div>
-            <button class="md:hidden" onclick="toggleMenu()" class="text-gray-700">
+            <button id="menuToggle" class="md:hidden text-gray-700" onclick="toggleMenu()">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                 </svg>
             </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="px-4 pt-2 pb-3 space-y-1">
+                <a href="#over" onclick="toggleMenu()" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition">Over</a>
+                <a href="#carriere" onclick="toggleMenu()" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition">Carrière</a>
+                <a href="#services" onclick="toggleMenu()" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition">Services</a>
+                <a href="#contact" onclick="toggleMenu()" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition">Contact</a>
+            </div>
         </div>
     </nav>
 
@@ -871,8 +881,10 @@
 
     <script>
         function toggleMenu() {
-            // Mobile menu toggle functionality
-            console.log('Menu toggled');
+            const mobileMenu = document.getElementById('mobileMenu');
+            if (mobileMenu) {
+                mobileMenu.classList.toggle('hidden');
+            }
         }
 
         // Smooth scrolling
