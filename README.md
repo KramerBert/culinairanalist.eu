@@ -68,7 +68,7 @@ Alle inhoud en styling kan direct in `index.html` worden aangepast.
 
 ## 📄 Licentie
 
-Privé website - Alle rechten voorbehouden © 2024
+Privé website - Alle rechten voorbehouden © 2027
 
 ---
 
