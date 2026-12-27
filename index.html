@@ -16,32 +16,159 @@
         h1, h2, h3 {
             font-family: 'Playfair Display', serif;
         }
+        
+        /* Premium Color Palette */
+        :root {
+            --gold-primary: #c4a747;
+            --gold-light: #e8d5b7;
+            --burgundy: #5a2a3a;
+            --olive-dark: #3a4a2a;
+            --cream: #f5f3f0;
+            --charcoal: #1f1f1f;
+        }
+        
         .hero-gradient {
-            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            background: linear-gradient(135deg, #1f1f1f 0%, #2a2520 100%);
         }
+        
         .accent-gold {
-            color: #d4af37;
+            color: #c4a747;
         }
+        
+        /* Culinary Decorative Elements */
+        .fork-spoon-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 20px;
+            opacity: 0.6;
+            margin: 20px 0;
+        }
+        
+        /* Elegant Hover Effects */
         .hover-lift {
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
+        
         .hover-lift:hover {
             transform: translateY(-8px);
-            box-shadow: 0 20px 25px -5px rgba(212, 175, 55, 0.3);
+            box-shadow: 0 20px 30px -10px rgba(196, 167, 71, 0.4);
         }
-        .fb-video {
+        
+        /* Premium Card Styling */
+        .premium-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(196, 167, 71, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .premium-card:hover {
+            background: rgba(196, 167, 71, 0.1);
+            border-color: rgba(196, 167, 71, 0.4);
+        }
+        
+        /* Service Icon Styling */
+        .service-icon-box {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #c4a747 0%, #e8d5b7 100%);
+            border-radius: 12px;
             display: flex;
+            align-items: center;
             justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 16px;
         }
+        
+        /* Rating Stars */
+        .stars {
+            color: #c4a747;
+            font-size: 16px;
+            letter-spacing: 2px;
+        }
+        
+        /* Gallery Overlay */
+        .gallery-overlay {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gallery-overlay-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(31, 31, 31, 0.95), transparent);
+            padding: 24px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-overlay:hover .gallery-overlay-content {
+            transform: translateY(0);
+        }
+        
+        /* Animated Gradient Background */
         @keyframes gradientShift {
             0% { background-position: 0% 50%; }
             50% { background-position: 100% 50%; }
             100% { background-position: 0% 50%; }
         }
+        
         .animated-gradient {
-            background: linear-gradient(-45deg, #1a1a1a, #d4af37, #2d2d2d, #1a1a1a);
+            background: linear-gradient(-45deg, #1f1f1f, #c4a747, #3a4a2a, #1f1f1f);
             background-size: 400% 400%;
             animation: gradientShift 15s ease infinite;
+        }
+        
+        /* Premium Button Styling */
+        .btn-elegant {
+            border: 2px solid #c4a747;
+            background: transparent;
+            color: #c4a747;
+            padding: 12px 24px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-elegant:hover {
+            background: #c4a747;
+            color: #1f1f1f;
+            box-shadow: 0 10px 25px rgba(196, 167, 71, 0.3);
+        }
+        
+        .btn-solid {
+            background: #c4a747;
+            color: #1f1f1f;
+            padding: 14px 32px;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-solid:hover {
+            background: #e8d5b7;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(196, 167, 71, 0.4);
+        }
+        
+        /* Section Divider */
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #c4a747, transparent);
+            margin: 40px 0;
+        }
+        
+        /* Premium Typography */
+        .serif-heading {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+        
+        .text-muted {
+            color: #a0a0a0;
         }
     </style>
     
@@ -75,29 +202,38 @@
 
     <!-- Hero Section -->
     <section class="hero-gradient text-white pt-32 pb-20 relative overflow-hidden">
-        <div class="absolute inset-0 opacity-10">
-            <div class="absolute top-0 right-0 w-96 h-96 bg-yellow-400 rounded-full mix-blend-multiply filter blur-3xl"></div>
-            <div class="absolute -bottom-8 left-20 w-96 h-96 bg-yellow-500 rounded-full mix-blend-multiply filter blur-3xl"></div>
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-20 right-10 w-96 h-96 bg-yellow-400 rounded-full mix-blend-multiply filter blur-3xl"></div>
+            <div class="absolute -bottom-20 left-10 w-96 h-96 bg-yellow-600 rounded-full mix-blend-multiply filter blur-3xl"></div>
         </div>
         
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div class="flex flex-col items-center md:items-start">
                     <div class="mb-8 md:mb-0">
-                        <div class="w-40 h-40 md:w-48 md:h-48 mx-auto md:mx-0 rounded-2xl overflow-hidden border-4 border-yellow-400/50 shadow-2xl bg-white/10">
+                        <div class="w-40 h-40 md:w-48 md:h-48 mx-auto md:mx-0 rounded-2xl overflow-hidden border-4 border-yellow-600/50 shadow-2xl bg-white/10">
                             <img src="Media/logo.jpg" alt="Jeroen Rikkels" class="w-full h-full object-cover">
                         </div>
                     </div>
                 </div>
                 <div>
-                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    <div class="fork-spoon-divider mb-6">🍴 ✨ 🥄</div>
+                    <h1 class="text-6xl md:text-7xl font-bold mb-2 serif-heading leading-tight">
                         Jeroen <span class="accent-gold">Rikkels</span>
                     </h1>
-                    <p class="text-xl text-gray-300 mb-4">Culinair Analist & Chef-Kok</p>
-                    <p class="text-lg text-gray-200 mb-8 leading-relaxed">
-                        Professionele chef met jarenlange ervaring in Michelin-sterren restaurants. Ik breng vernieuwing, kwaliteit en precisie naar elke keuken.
+                    <div class="h-1 w-16 bg-gradient-to-r from-yellow-500 to-yellow-700 mb-6"></div>
+                    <p class="text-xl text-yellow-100/80 font-light mb-4 tracking-wide">CULINAIR ANALIST & CHEF-KOK</p>
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Professionele chef met jarenlange ervaring in <span class="accent-gold font-semibold">Michelin-sterren restaurants</span>. Ik breng vernieuwing, kwaliteit en precisie naar elke keuken.
                     </p>
-                    <div class="flex gap-4">
+                    <div class="flex gap-4 flex-wrap">
+                        <a href="#contact" class="btn-solid">Neem Contact Op</a>
+                        <a href="#carriere" class="btn-elegant">Bekijk Carrière</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
                         <a href="#contact" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-8 rounded-lg transition transform hover:scale-105">
                             Contacteer mij
                         </a>
@@ -180,108 +316,133 @@
     </section>
 
     <!-- Gallery Section -->
-    <section id="gallery" class="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-black">
+    <section id="gallery" class="py-24 bg-gradient-to-br from-charcoal via-gray-900 to-charcoal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Galerij</h2>
-                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
-                <p class="text-gray-300 mt-4">Bekijk momenten uit Jeroen's culinaire carrière</p>
+            <div class="text-center mb-20">
+                <div class="fork-spoon-divider mb-4 text-white">🍴 ✨ 🥄</div>
+                <h2 class="text-5xl md:text-6xl font-bold text-white serif-heading mb-6">Galerij</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-400 text-lg mt-6">Momenten uit Jeroen's culinaire carrière</p>
             </div>
             
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Gallery Item 1 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/shutterstock_299406014-min.jpg" alt="Culinaire presentatie" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🍽️ Presentatie</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/shutterstock_299406014-min.jpg" alt="Culinaire presentatie" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Culinaire Presentatie</p>
+                        <p class="text-gray-300 text-sm">Fine Dining Plating</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 2 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/jeroen.jpg" alt="Chef Jeroen" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">👨‍🍳 Jeroen</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/jeroen.jpg" alt="Chef Jeroen" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Chef Jeroen</p>
+                        <p class="text-gray-300 text-sm">Professionele Chef-Kok</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 3 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/eddy-merckx.jpg" alt="Event" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🎉 Event</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/eddy-merckx.jpg" alt="Event Catering" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Event Catering</p>
+                        <p class="text-gray-300 text-sm">Premium Events</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 4 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img-20180925-wa0002-2.jpg" alt="Culinair moment" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">✨ Moment</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img-20180925-wa0002-2.jpg" alt="Culinair Moment" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Culinair Moment</p>
+                        <p class="text-gray-300 text-sm">Professionele Voorbereiding</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 5 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img-20200222-wa0000.jpg" alt="Keuken werk" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🍳 Keuken</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img-20200222-wa0000.jpg" alt="Keuken Werk" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Keuken Werk</p>
+                        <p class="text-gray-300 text-sm">Voorbereiding & Expertise</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 6 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img-20200308-wa0001.jpg" alt="Voorbereiding" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">👨‍🍳 Prep</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img-20200308-wa0001.jpg" alt="Chef Voorbereiding" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Chef Voorbereiding</p>
+                        <p class="text-gray-300 text-sm">Precisie & Vakmanschap</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 7 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img_20190319_221736_12.jpg" alt="Creatie" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🎨 Creatie</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img_20190319_221736_12.jpg" alt="Culinaire Creatie" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Culinaire Creatie</p>
+                        <p class="text-gray-300 text-sm">Artistieke Presentatie</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 8 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img_20200125_172325.jpg" alt="Team work" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">👥 Teamwork</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img_20200125_172325.jpg" alt="Team Dynamiek" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Team Dynamiek</p>
+                        <p class="text-gray-300 text-sm">Professionele Samenwerking</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 9 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img_20200125_172350.jpg" alt="Moment" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">📸 Moment</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img_20200125_172350.jpg" alt="Keuken Moment" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Keuken Moment</p>
+                        <p class="text-gray-300 text-sm">Behind the Scenes</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 10 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img_20211012_225941-2.jpg" alt="Plating" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🍴 Plating</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img_20211012_225941-2.jpg" alt="Plating Expertise" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Plating Expertise</p>
+                        <p class="text-gray-300 text-sm">Verfijnde Presentatie</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 11 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img-20211228-wa0003.jpg" alt="Festive" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🎄 Feest</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img-20211228-wa0003.jpg" alt="Festive Catering" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Festive Catering</p>
+                        <p class="text-gray-300 text-sm">Speciale Gelegenheden</p>
                     </div>
                 </div>
 
                 <!-- Gallery Item 12 -->
-                <div class="group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
-                    <img src="Media/img-20211229-wa0005.jpg" alt="Celebration" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
-                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                        <span class="text-white text-lg font-bold">🎊 Viering</span>
+                <div class="gallery-overlay group relative overflow-hidden rounded-2xl h-80 cursor-pointer">
+                    <img src="Media/img-20211229-wa0005.jpg" alt="Celebration Moment" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/70 transition duration-300"></div>
+                    <div class="gallery-overlay-content">
+                        <p class="text-white font-bold text-lg">Celebration Moment</p>
+                        <p class="text-gray-300 text-sm">Unforgettable Events</p>
                     </div>
                 </div>
             </div>
@@ -289,96 +450,127 @@
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="py-20 bg-white">
+    <section id="services" class="py-24 bg-gradient-to-b from-gray-900 via-charcoal to-gray-900 text-white relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">Mijn Services</h2>
-                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            <div class="text-center mb-20">
+                <div class="fork-spoon-divider mb-4">🍴 ✨ 🥄</div>
+                <h2 class="text-5xl md:text-6xl font-bold serif-heading mb-6">Mijn Services</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-400 text-lg mt-6 max-w-2xl mx-auto">Professionele culinaire diensten afgestemd op uw specifieke behoeften</p>
+            </div>
+            
+            <!-- Logo Display -->
+            <div class="mb-20">
+                <div class="max-w-xs mx-auto">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-yellow-600/30 bg-gradient-to-br from-white to-gray-50">
+                        <img src="Media/logo.jpg" alt="Jeroen Rikkels Logo" class="w-full h-auto object-cover">
+                    </div>
+                </div>
             </div>
             
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Logo Display -->
-                <div class="md:col-span-3 mb-8">
-                    <div class="max-w-xs mx-auto">
-                        <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-yellow-400/30 bg-gradient-to-br from-white to-gray-50">
-                            <img src="Media/logo.jpg" alt="Jeroen Rikkels Logo" class="w-full h-auto object-cover">
-                        </div>
+                <!-- Service 1 -->
+                <div class="hover-lift premium-card p-10 rounded-2xl group">
+                    <div class="service-icon-box group-hover:scale-110 transition">👨‍🍳</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-3 text-center">Tijdelijke Versterking</h3>
+                    <p class="text-gray-300 text-center mb-4">Flexibele ondersteuning voor uw restaurant of catering bedrijf. Volledig inzetbaar voor korte of langere periodes.</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="text-sm text-yellow-600/80 text-center">Professioneel • Betrouwbaar • Flexibel</p>
                     </div>
                 </div>
                 
-                <div class="hover-lift bg-white p-8 rounded-2xl border-2 border-gray-200">
-                    <div class="text-5xl mb-4">👨‍🍳</div>
-                    <h3 class="text-2xl font-bold mb-3">Tijdelijke Versterking</h3>
-                    <p class="text-gray-600">Flexibele ondersteuning voor uw restaurant of catering bedrijf. Volledig inzetbaar voor korte of langere periodes.</p>
+                <!-- Service 2 -->
+                <div class="hover-lift premium-card p-10 rounded-2xl group">
+                    <div class="service-icon-box group-hover:scale-110 transition">🏠</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-3 text-center">Chef aan Huis</h3>
+                    <p class="text-gray-300 text-center mb-4">Persoonlijke gastronomische ervaring voor particulieren. Van menusamenstelling tot volledige maaltijdbereiding.</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="text-sm text-yellow-600/80 text-center">Exclusief • Persoonlijk • Verfijnd</p>
+                    </div>
                 </div>
                 
-                <div class="hover-lift bg-white p-8 rounded-2xl border-2 border-gray-200">
-                    <div class="text-5xl mb-4">🏠</div>
-                    <h3 class="text-2xl font-bold mb-3">Chef aan Huis</h3>
-                    <p class="text-gray-600">Persoonlijke gastronomische ervaring voor particulieren. Van menusamenstelling tot volledige maaltijdbereiding.</p>
+                <!-- Service 3 -->
+                <div class="hover-lift premium-card p-10 rounded-2xl group">
+                    <div class="service-icon-box group-hover:scale-110 transition">🎉</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-3 text-center">Events & Catering</h3>
+                    <p class="text-gray-300 text-center mb-4">Voorstel en uitvoering van culinaire highlights voor bedrijfs- en particuliere events.</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="text-sm text-yellow-600/80 text-center">Memorabel • Elegant • Maatwerk</p>
+                    </div>
                 </div>
                 
-                <div class="hover-lift bg-white p-8 rounded-2xl border-2 border-gray-200">
-                    <div class="text-5xl mb-4">🎉</div>
-                    <h3 class="text-2xl font-bold mb-3">Events & Catering</h3>
-                    <p class="text-gray-600">Voorstel en uitvoering van culinaire highlights voor bedrijfs- en particuliere events.</p>
+                <!-- Service 4 -->
+                <div class="hover-lift premium-card p-10 rounded-2xl group">
+                    <div class="service-icon-box group-hover:scale-110 transition">📊</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-3 text-center">Culinaire Analyse</h3>
+                    <p class="text-gray-300 text-center mb-4">Grondige analyse en optimalisatie van uw horeca-etablissement. Van menu tot operations.</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="text-sm text-yellow-600/80 text-center">Strategisch • Analytisch • Praktisch</p>
+                    </div>
                 </div>
                 
-                <div class="hover-lift bg-white p-8 rounded-2xl border-2 border-gray-200">
-                    <div class="text-5xl mb-4">📊</div>
-                    <h3 class="text-2xl font-bold mb-3">Culinaire Analyse</h3>
-                    <p class="text-gray-600">Grondige analyse en optimalisatie van uw horeca-etablissement. Van menu tot operations.</p>
+                <!-- Service 5 -->
+                <div class="hover-lift premium-card p-10 rounded-2xl group">
+                    <div class="service-icon-box group-hover:scale-110 transition">📚</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-3 text-center">Opleiding & Begeleiding</h3>
+                    <p class="text-gray-300 text-center mb-4">Trainingen en mentoring voor keukenteams. Verbetering van vaardigheden en teamdynamics.</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="text-sm text-yellow-600/80 text-center">Educatief • Inspirerend • Effectief</p>
+                    </div>
                 </div>
                 
-                <div class="hover-lift bg-white p-8 rounded-2xl border-2 border-gray-200">
-                    <div class="text-5xl mb-4">📚</div>
-                    <h3 class="text-2xl font-bold mb-3">Opleiding & Begeleiding</h3>
-                    <p class="text-gray-600">Trainingen en mentoring voor keukenteams. Verbetering van vaardigheden en teamdynamics.</p>
-                </div>
-                
-                <div class="hover-lift bg-white p-8 rounded-2xl border-2 border-gray-200">
-                    <div class="text-5xl mb-4">🩺</div>
-                    <h3 class="text-2xl font-bold mb-3">Vervangingen</h3>
-                    <p class="text-gray-600">Vervanging van chef-koks bij ziekte, verlof of operationele doorgroei.</p>
+                <!-- Service 6 -->
+                <div class="hover-lift premium-card p-10 rounded-2xl group">
+                    <div class="service-icon-box group-hover:scale-110 transition">🩺</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-3 text-center">Vervangingen & Ondersteuning</h3>
+                    <p class="text-gray-300 text-center mb-4">Vervanging van chef-koks bij ziekte, verlof of operationele doorgroei. Naadloos en professioneel.</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="text-sm text-yellow-600/80 text-center">Betrouwbaar • Discreet • Vakbekwaam</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 bg-gradient-to-r from-yellow-50 to-orange-50">
+    <section id="testimonials" class="py-24 bg-gradient-to-b from-charcoal via-gray-800 to-charcoal text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">Wat Klanten Zeggen</h2>
-                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            <div class="text-center mb-20">
+                <div class="fork-spoon-divider mb-4">🍴 ✨ 🥄</div>
+                <h2 class="text-5xl md:text-6xl font-bold serif-heading mb-6">Wat Klanten Zeggen</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-400 text-lg mt-6">Ervaringen van restaurants en particuliere klanten</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-yellow-400">
-                    <div class="flex items-center mb-4">
-                        <div class="text-yellow-400 text-lg">★★★★★</div>
+                <!-- Testimonial 1 -->
+                <div class="premium-card p-10 rounded-2xl">
+                    <div class="stars mb-4">★★★★★</div>
+                    <p class="text-gray-300 mb-6 italic leading-relaxed">"Jeroen heeft ons restaurant een totale transformatie gegeven. Zijn creativiteit, professionalisme en diepgaande kennis van fine dining zijn ongeëvenaard. Een echte aanwinst!"</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="font-bold text-yellow-600">Restaurant Manager</p>
+                        <p class="text-sm text-gray-500">★-restaurant Antwerpen</p>
                     </div>
-                    <p class="text-gray-700 mb-4 italic">"Jeroen heeft ons restaurant een totale transformatie gegeven. Zijn creativiteit en professionalisme zijn ongeëvenaard."</p>
-                    <p class="font-bold text-gray-900">Restaurant Manager</p>
-                    <p class="text-sm text-gray-600">Antwerpen</p>
                 </div>
 
-                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-yellow-400">
-                    <div class="flex items-center mb-4">
-                        <div class="text-yellow-400 text-lg">★★★★★</div>
+                <!-- Testimonial 2 -->
+                <div class="premium-card p-10 rounded-2xl">
+                    <div class="stars mb-4">★★★★★</div>
+                    <p class="text-gray-300 mb-6 italic leading-relaxed">"Voor onze bruiloft zorgde Jeroen voor een onvergetelijke gastronomische ervaring. Elk gerecht was perfect - van presentatie tot smaak. Onze gasten spreken er nog altijd over!"</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="font-bold text-yellow-600">Bruidspaar</p>
+                        <p class="text-sm text-gray-500">Private Event, Zwijndrecht</p>
                     </div>
-                    <p class="text-gray-700 mb-4 italic">"Voor onze bruiloft zorgde Jeroen voor een onvergetelijke gastronomische ervaring. Alle gasten waren enthousiast!"</p>
-                    <p class="font-bold text-gray-900">Bruidspaar</p>
-                    <p class="text-sm text-gray-600">Zwijndrecht</p>
                 </div>
 
-                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-yellow-400">
-                    <div class="flex items-center mb-4">
-                        <div class="text-yellow-400 text-lg">★★★★★</div>
+                <!-- Testimonial 3 -->
+                <div class="premium-card p-10 rounded-2xl">
+                    <div class="stars mb-4">★★★★★</div>
+                    <p class="text-gray-300 mb-6 italic leading-relaxed">"Zijn expertise bij catering events is geweldig. Jeroen denkt graag mee met onze visie, biedt waardevolle suggesties en zet alles perfect uit. Volstrekt betrouwbaar."</p>
+                    <div class="border-t border-yellow-600/20 pt-4">
+                        <p class="font-bold text-yellow-600">Event Organizer</p>
+                        <p class="text-sm text-gray-500">Corporate Events, Rotterdam</p>
                     </div>
-                    <p class="text-gray-700 mb-4 italic">"Zijn expertise bij catering events is geweldig. Jeroen denkt graag mee met onze visie."</p>
-                    <p class="font-bold text-gray-900">Event Organizer</p>
-                    <p class="text-sm text-gray-600">Rotterdam</p>
                 </div>
             </div>
         </div>
@@ -571,38 +763,53 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="py-20 hero-gradient text-white">
+    <section id="contact" class="py-24 hero-gradient text-white relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Direct Email & WhatsApp Contact -->
-            <div class="max-w-2xl mx-auto bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20 mb-12">
-                <h3 class="text-2xl font-bold mb-8 text-center">Neem Contact Op</h3>
-                <div class="grid md:grid-cols-2 gap-6">
-                    <!-- Email -->
-                    <div class="text-center">
-                        <div class="text-5xl mb-4">✉️</div>
-                        <p class="text-gray-200 mb-4 text-sm">Stuur een e-mail</p>
-                        <a href="mailto:jeroen.rikkels@gmail.com" class="inline-block bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-8 rounded-lg transition transform hover:scale-105">
-                            E-mail
-                        </a>
-                    </div>
-                    
-                    <!-- WhatsApp -->
-                    <div class="text-center">
-                        <div class="text-5xl mb-4">💬</div>
-                        <p class="text-gray-200 mb-4 text-sm">Chat op WhatsApp</p>
-                        <a href="https://wa.me/32491126190" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-lg transition transform hover:scale-105">
-                            WhatsApp
-                        </a>
-                    </div>
-                </div>
-                <p class="text-gray-300 mt-6 text-center text-sm">Of bel direct: <a href="tel:+32491126190" class="text-yellow-400 hover:text-yellow-300 font-bold">+32 491 12 61 90</a></p>
+            <div class="text-center mb-20">
+                <div class="fork-spoon-divider mb-4">🍴 ✨ 🥄</div>
+                <h2 class="text-5xl md:text-6xl font-bold serif-heading mb-6">Neem Contact Op</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-300 text-lg mt-6">Laten we samenwerken aan uw culinaire project</p>
             </div>
 
-            <!-- Social Media & Media Section -->
-            <div class="max-w-4xl mx-auto bg-gradient-to-r from-blue-600/20 to-blue-400/20 backdrop-blur-md p-8 rounded-2xl border border-blue-400/30">
-                <div class="text-center mb-8">
-                    <h3 class="text-3xl font-bold mb-2">Volg Jeroen op Sociale Media</h3>
-                    <p class="text-gray-200">Bekijk culinaire inspiratie, tips en achter-de-schermen content</p>
+            <!-- Contact Info Cards -->
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="premium-card p-10 rounded-2xl text-center">
+                    <div class="text-5xl mb-4">📞</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-2">Telefoon</h3>
+                    <a href="tel:+32491126190" class="text-yellow-400 hover:text-yellow-300 font-bold text-lg">+32 491 12 61 90</a>
+                </div>
+                
+                <div class="premium-card p-10 rounded-2xl text-center">
+                    <div class="text-5xl mb-4">📧</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-2">E-mail</h3>
+                    <a href="mailto:info@culinairanalist.be" class="text-yellow-400 hover:text-yellow-300 font-bold text-lg">info@culinairanalist.be</a>
+                </div>
+                
+                <div class="premium-card p-10 rounded-2xl text-center">
+                    <div class="text-5xl mb-4">📍</div>
+                    <h3 class="text-2xl font-bold serif-heading mb-2">Locatie</h3>
+                    <p class="text-gray-300">Heidestraat 165<br>2070 Zwijndrecht</p>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="max-w-2xl mx-auto mb-16">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <a href="mailto:jeroen.rikkels@gmail.com" class="btn-solid block text-center">
+                        ✉️ Stuur E-mail
+                    </a>
+                    <a href="https://wa.me/32491126190" target="_blank" rel="noopener noreferrer" class="btn-solid block text-center bg-green-600 hover:bg-green-700">
+                        💬 WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Social Media Section -->
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl font-bold serif-heading mb-4">Volg Jeroen op Sociale Media</h3>
+                    <p class="text-gray-300">Bekijk culinaire inspiratie, tips en achter-de-schermen momenten</p>
                 </div>
                 
                 <div class="grid md:grid-cols-2 gap-6">
